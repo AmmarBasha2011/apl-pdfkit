@@ -1,0 +1,20 @@
+{
+  "name": "pdfkit",
+  "package": "pdfkit",
+  "version": "1.0.0",
+  "title": "مكتبة pdfkit — مكتبة pdfkit للغة APL للغة APL",
+  "description": "مكتبة pdfkit للغة APL. كلمات عربية للغة APL تلف حزمة pdfkit.",
+  "entry": "pdfkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pdfkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pdfkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pdfkit"
+}
