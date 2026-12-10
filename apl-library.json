@@ -3,7 +3,7 @@
  "package": "pdfkit",
  "version": "1.0.0",
  "title": "مكتبة pdfkit للغة APL",
- "description": "مكتبة pdfkit للغة APL. كلمات عربية للغة APL تلف حزمة pdfkit.",
+ "description": "تحويل HTML إلى PDF بأسماء عربية: الروابط والملفات والإعدادات.",
  "entry": "pdfkit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
